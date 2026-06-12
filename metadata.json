@@ -1,0 +1,6 @@
+{
+  "name": "Amar Kalkini",
+  "description": "A comprehensive local directory and utility app for the Kalkini area, offering data about doctors, hospitals, buses, house renting and more.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
